@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ribbonflora · Inscripciones</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<div class="app">
+
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+        <div class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/>
+            <circle cx="9" cy="13" r="3"/><circle cx="15" cy="13" r="3"/>
+            <path d="M12 16v4M8 20c2-1 6-1 8 0"/>
+          </g>
+        </svg>
+      </span>
+            Ribbonflora
+        </div>
+        <button class="btn-new">+ &nbsp;Nueva conversación</button>
+
+        <div class="recents-label">Recientes</div>
+        <a class="recent" href="../index.html">Horarios de sesiones</a>
+        <a class="recent active" href="inscripciones.html">Inscripciones</a>
+
+        <div class="sidebar-foot">
+            <div class="ai-note">
+                <strong>Estás hablando con una IA.</strong> Puede equivocarse: verifica la fuente.
+            </div>
+            <button class="btn-login">Iniciar sesión</button>
+        </div>
+    </aside>
+
+    <!-- Principal -->
+    <main class="main">
+        <header class="topbar">
+            <span class="pill">🤖 Asistente con IA</span>
+            <div class="topbar-right">
+                <button class="chip-btn">Chat temporal</button>
+                <button class="chip-btn" aria-label="Tema">☾</button>
+            </div>
+        </header>
+
+        <div class="thread">
+            <div class="chat">
+
+                <!-- Turno 1: pregunta -->
+                <div class="row user">
+                    <div class="bubble-user">¿Cómo me inscribo a un taller?</div>
+                </div>
+
+                <!-- Turno 1: respuesta con fuente -->
+                <div class="assistant">
+                    <div class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="13" r="3"/><circle cx="15" cy="13" r="3"/><path d="M12 16v4M8 20c2-1 6-1 8 0"/></g></svg></div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <p>Para inscribirte a un taller, sigue estos pasos:</p>
+                        <ul>
+                            <li>Ingresa al formulario de inscripción desde la agenda.</li>
+                            <li>Elige el taller y la fecha disponible.</li>
+                            <li>Confirma con tu correo institucional.</li>
+                        </ul>
+                        <span class="source">
+              📄 Fuente: <a href="#">Inscripciones a talleres — Wikipedia</a>
+            </span>
+                        <div class="feedback">
+                            ¿Te fue útil?
+                            <button class="on" aria-label="Sí">👍</button>
+                            <button aria-label="No">👎</button>
+                            <span class="thanks">¡Gracias por tu opinión!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Turno 2: pregunta -->
+                <div class="row user">
+                    <div class="bubble-user">¿Hay cupo en el taller de mañana?</div>
+                </div>
+
+                <!-- Turno 2: error honesto -->
+                <div class="assistant">
+                    <div class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="13" r="3"/><circle cx="15" cy="13" r="3"/><path d="M12 16v4M8 20c2-1 6-1 8 0"/></g></svg></div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <div class="card error">
+                            <div class="card-title">No pude consultar los cupos en este momento.</div>
+                            No puedo confirmar la disponibilidad en tiempo real. No quiero darte un dato que no puedo verificar.
+                            <div class="card-actions">
+                                <button class="btn-solid">Intentar de nuevo</button>
+                                <button class="btn-outline">Hablar con una persona</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aviso de límites -->
+                <div class="assistant">
+                    <div class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="13" r="3"/><circle cx="15" cy="13" r="3"/><path d="M12 16v4M8 20c2-1 6-1 8 0"/></g></svg></div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <div class="card warn">
+                            <div class="card-title">Esto está fuera de lo que puedo responder.</div>
+                            No tengo acceso a tu historial de inscripciones ni puedo cambiarla por ti. Solo respondo con base en documentos oficiales.
+                        </div>
+                        <div class="suggest">
+                            <button>¿Cómo me inscribo a un taller?</button>
+                            <button>¿Dónde veo la agenda completa?</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salida a una persona -->
+                <div class="assistant">
+                    <div class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="13" r="3"/><circle cx="15" cy="13" r="3"/><path d="M12 16v4M8 20c2-1 6-1 8 0"/></g></svg></div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <div class="handoff">
+                            <div>
+                                <div class="handoff-title">¿Quieres hablar con una persona del equipo?</div>
+                                <div class="handoff-text">
+                                    Un miembro del equipo puede ayudarte con inscripciones y casos específicos. Te responderá en horario de oficina.
+                                </div>
+                                <div class="card-actions">
+                                    <button class="btn-solid">Contactar al equipo</button>
+                                    <button class="btn-outline">Seguir con el asistente</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Campo de texto -->
+        <div class="composer-wrap">
+            <div class="composer">
+                <input type="text" placeholder="Pregunta algo, p. ej. «¿Cómo me inscribo a un taller?»">
+                <button class="send" aria-label="Enviar">↑</button>
+            </div>
+            <div class="disclaimer">Ribbonflora puede cometer errores. Revisa siempre la fuente.</div>
+        </div>
+    </main>
+
+</div>
+</body>
+</html>
