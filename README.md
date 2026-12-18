@@ -5,12 +5,15 @@ Esta carpeta contiene una maqueta estática de la interfaz del asistente Ribbonf
 No hay modelo de IA conectado. Los botones y el campo de texto son visuales y no envían nada.
 
 ## Archivos
-
+ 
 ```
 ribbonflora-maqueta/
-├── index.html   → estructura de la página (qué elementos existen)
-├── styles.css   → apariencia (colores, tamaños, espacios, disposición)
-└── README.md    → este documento
+├── index.html            → chat "Horarios de sesiones"
+├── README.md             → este documento
+├── css/
+│   └── styles.css        → apariencia (colores, tamaños, espacios, disposición)
+└── pages/
+    └── inscripciones.html → chat "Inscripciones"
 ```
 
 ## Cómo ejecutarla
