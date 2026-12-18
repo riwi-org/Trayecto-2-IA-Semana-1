@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ribbonflora · Maqueta de la sesión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-mark">✿</span>
+            Ribbonflora
+        </div>
+        <button class="btn-new">+ &nbsp;Nueva conversación</button>
+
+        <div class="recents-label">Recientes</div>
+        <a class="recent active" href="#">Horarios de sesiones</a>
+        <a class="recent" href="#">Inscripciones</a>
+
+        <div class="sidebar-foot">
+            <div class="ai-note">
+                <strong>Estás hablando con una IA.</strong> Puede equivocarse: verifica la fuente.
+            </div>
+            <button class="btn-login">Iniciar sesión</button>
+        </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+        <header class="topbar">
+            <span class="pill">🤖 Asistente con IA</span>
+            <div class="topbar-right">
+                <button class="chip-btn">Chat temporal</button>
+                <button class="chip-btn" aria-label="Tema">☾</button>
+            </div>
+        </header>
+
+        <div class="thread">
+
+            <!-- 1. Pregunta y respuesta con fuente -->
+            <section class="view">
+                <div class="view-label">1 · Pregunta y respuesta con fuente</div>
+
+                <div class="row user">
+                    <div class="bubble-user">¿Cuándo es la sesión de IA?</div>
+                </div>
+
+                <div class="assistant">
+                    <div class="avatar">✿</div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <p>La sesión de IA es el <strong>jueves 26 de noviembre</strong>.</p>
+                        <ul>
+                            <li>Hora: 10:00 a. m. – 12:00 m.</li>
+                            <li>Lugar: Sala 3 y transmisión en línea</li>
+                            <li>Trae tu portátil</li>
+                        </ul>
+                        <span class="source">
+              📄 Fuente: <a href="#">Inteligencia artificial — Wikipedia</a>
+            </span>
+                        <div class="feedback">
+                            ¿Te fue útil?
+                            <button class="on" aria-label="Sí">👍</button>
+                            <button aria-label="No">👎</button>
+                            <span>¡Gracias por tu opinión!</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Error honesto -->
+            <section class="view">
+                <div class="view-label">2 · Error honesto</div>
+
+                <div class="assistant">
+                    <div class="avatar">✿</div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <div class="card error">
+                            <div class="card-title">No pude responder en este momento.</div>
+                            No encontré esa información en los documentos oficiales ni pude consultar el servicio. No quiero darte un dato que no puedo verificar.
+                            <div class="card-actions">
+                                <button class="btn-solid">Intentar de nuevo</button>
+                                <button class="btn-outline">Hablar con una persona</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Aviso de límites -->
+            <section class="view">
+                <div class="view-label">3 · Aviso de límites</div>
+
+                <div class="assistant">
+                    <div class="avatar">✿</div>
+                    <div class="assistant-body">
+                        <div class="meta">Ribbonflora · IA</div>
+                        <div class="card warn">
+                            <div class="card-title">Esto está fuera de lo que puedo responder.</div>
+                            Solo respondo con base en documentos oficiales de Ribbonflora. No tengo acceso a inscripciones personales, pagos ni datos de tu cuenta.
+                        </div>
+                        <div class="suggest">
+                            <button>¿Cuándo es la sesión de IA?</button>
+                            <button>¿Dónde se publica la agenda?</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Salida a una persona -->
+            <section class="view">
+                <div class="view-label">4 · Salida a una persona</div>
+
+                <div class="handoff">
+                    <div class="avatar">👤</div>
+                    <div>
+                        <div class="handoff-title">¿Quieres hablar con una persona del equipo?</div>
+                        <div class="handoff-text">
+                            Un miembro del equipo puede ayudarte con inscripciones y casos específicos. Te responderá en horario de oficina.
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-solid">Contactar al equipo</button>
+                            <button class="btn-outline">Seguir con el asistente</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Composer -->
+        <div class="composer-wrap">
+            <div class="composer">
+                <input type="text" placeholder="Pregunta algo, p. ej. «¿Cuándo es la sesión de IA?»">
+                <button class="send" aria-label="Enviar">↑</button>
+            </div>
+            <div class="disclaimer">Ribbonflora puede cometer errores. Revisa siempre la fuente.</div>
+        </div>
+    </main>
+
+</div>
+</body>
+</html>
